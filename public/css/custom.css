@@ -1,0 +1,46 @@
+:root {
+  --brand-color: #d4af37;
+  --text-color: #1f2937;
+}
+
+body {
+  color: var(--text-color);
+}
+
+a {
+  color: var(--brand-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.btn-brand {
+  background-color: var(--brand-color);
+  border-color: var(--brand-color);
+  color: #111827;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.filter-panel {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.topbar-search { display: none !important; }
+.topbar-custom .dropdown.notification-list.topbar-dropdown:first-of-type { display: none !important; }
+.dataTables_filter { display: none !important; }
+.btn,
+a.btn,
+a.btn:hover {
+  text-decoration: none !important;
+}
+
+.nav-link.nav-user,
+.nav-link.nav-user:hover {
+  text-decoration: none !important;
+}
